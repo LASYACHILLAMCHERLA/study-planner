@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Study Planner</h1>
+    <p>Stay organized and achieve your goals!</p>
+  </header>
+
+  <main>
+    <section id="goals">
+      <h2>🎯 Today's Goal</h2>
+      <input type="text" id="goalInput" placeholder="Enter your goal for today">
+      <button onclick="saveGoal()">Save Goal</button>
+      <p id="savedGoal"></p>
+    </section>
+
+    <section id="subjects">
+      <h2>📘 Subjects to Study</h2>
+      <input type="text" id="subjectInput" placeholder="Add a subject/topic">
+      <button onclick="addSubject()">Add Subject</button>
+      <ul id="subjectList"></ul>
+    </section>
+
+    <section id="breakTips">
+      <h2>⏳ Break Time Tips</h2>
+      <button onclick="toggleTips()">Show/Hide Tips</button>
+      <p id="tips" style="display: none;">💡 Take a short walk, drink water, stretch your body, or close your eyes for a few minutes.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy;Study Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
